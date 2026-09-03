@@ -1,0 +1,11 @@
+{
+  "@odata.type": "#microsoft.graph.windowsUpdates.knowsIssue",
+  "description": "String",
+  "id": "String (identifier)",
+  "lastUpdatedDateTime": "String (timestamp)",
+  "resolvedDateTime": "String (timestamp)",
+  "startDateTime": "String (timestamp)",
+  "status": "String",
+  "title": "String",
+  "webViewUrl": "String"
+}
